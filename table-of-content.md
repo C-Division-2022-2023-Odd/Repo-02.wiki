@@ -1,8 +1,14 @@
 |sl.no.|project  | list of electronic components | list of mechanical components| working principle | function | roll no. | name | link |
 |------|---------|-------------------------------|-------------------------------|-------------------|---------|-----------|------|------|
-|       |         |                              |                               |                    |         |           |       |       |
-|       |         |                              |                               |                    |         |           |       |       |
-|       |         |                              |                               |                    |         |           |       |       |
-|       |         |                              |                               |                    |         |           |       |       |
-|       |         |                              |                               |                    |         |           |       |       |
-|       |         |                              |                               |                    |         |           |       |       |
+|  1     |robot arm |                            |Links,internal sensor,power source |positions itself to access workpieces during operation and then uses the end-effector to finish a task.          |  automate the process of placing goods or products onto pallets.|        |       |   https://www.instructables.com/Pick-and-Place-Robotic-Arm/               |                 |     
+|   2    |  Arduino  | USB connector,power led indicator ,main ic            |   ---------                       |led,motors,speakers,gps unit,the interne| ATMEL AVR microcontroller|345|Akash.M|https://youtu.be/qWxGIH0y06c,https://youtu.be/j2reiw1ptgk,https://youtu.be/njo-CrHx2V0 
+|    3   | ESP32 servo motor |SB560 Diode,78056v votage regulator,3mm led,2pin 5mm screw terminal,ESP32 DEVKIT V1 |    -------                       |    it consists of DC motor,a gear system,a position sensor,and a control cirtuit. |  convert the control signal of the controller into the rotational angular displacement or angular velocity of the motor output shaft.| 312          |Keerthi.p       |  https://youtu.be/bLnAJ-mSElE, https://youtu.be/Ogm3ITBxkL8,https://youtu.be/ADJGxOrEZAM   |
+|     4  |Robotic gripper         |servos(tower pro MG996R),10k potentiometer|Bolts and Nuts|The controller provides a signal relating to the force, position, or the speed required of the robot|enable robots to pick up and hold objects|364|Vaishnavi.K|https://youtu.be/i-hjrkyeh30,https:    |
+|      5 |Vaccum suction robot arm|Robot arm kit,solenoid valve,Arduino UNOR3|Vaccum pump,ON/OFFswitch,9v adapter.|it controlled by arduino, There are 4 servo motors on the robotic arm. There are 3 high torque and high quality servo motors|         |364 |Vaishnavi.K|https://youtu.be/eVz7mOJVvQc       |
+|       6|Robot elbow and sholder|SG90 Micro servo,MG 996R servo|                               |                    |         |           |       |       |
+|      7 |         |                              |                               |                    |         |           |       |       |
+|       8|         |                              |                               |                    |         |           |       |       |
+|       9|         |                              |                               |                    |         |           |       |       |
+|       10|         |                              |                               |                    |         |           |       |       |
+|       11|         |                              |                               |                    |         |           |       |       |
+|       12|         |                              |                               |                    |         |           |       |       |
