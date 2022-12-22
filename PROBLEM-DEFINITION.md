@@ -51,11 +51,11 @@ Design a semi-automatic robo arm, which is able to do accurate and hygienic ,pic
 IDENTIFYING CLIENT'S OBJECTIVES
 |  |                                                  |
 |--|--------------------------------------------------|
-|1 | MACHINE SHOULD BE SEMIAUTOMATED OR MANUAL MACHINE |
-|2 | WHAT KIND OF MATERIAL SHOULD BE USED |
-|3| MACHINE SHOULD BE USER FRIENDLY|
-|4| WHICH SERVOS HAVE TO BE USED |
-|5| MACHINE SHOULD BE PORTABLE |
+|1 | Machine should be semiautomatic or manual machine |
+|2 | What kind of material should be used|
+|3| Machine should be user friendly|
+|4| Which servos have to be used|
+|5| Machine should be portable |
 
 CONCEPT DESIGN NO 1
 ![IMG20221222143748](https://user-images.githubusercontent.com/119568313/209100032-8d92b79a-b7dc-4bdd-9081-8fae9eacc40b.jpg)
