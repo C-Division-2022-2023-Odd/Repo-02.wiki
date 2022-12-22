@@ -8,23 +8,23 @@ TABLE 1: QUESTIONS AND ANSWERS
 |SI |QUESTION | ANSWERS    | OBJECTIVE |FUNCTION | CONSTRAINT |
 |--|-------|------------|-----------|---------|------------|  
 |1| How much machine can cost | 50000 |    |   | YES   |
-|2| What kind of features expected | SENSOR , BLUETOTH |  | YES | |
-|3|Maximum weight of machine | LESS THEN ONE KG | | | YES |
+|2| What kind of features expected | sensor,bluetooth |  | YES | |
+|3|Maximum weight of machine | Less then one kg | | | YES |
 |4|What should be the size of machine|  1.5FT*1.5FT*1.5FT| | |YES|
-|5|Duration of machine | TWO HOURS | | | YES |
-|6|Do you want a automated machine or manual| SEMIAUTOMATIC | THE MACHINE SHOULD BE SEMIAUTOMATIC | | |
-|7|Connectivity of the product | THE MACHINE SHOULD BE PROTABLE |  IT SHOULD BE PROTABLE | | |
-|8|What kind of material should be used | METAL | IT SHOULD BE MADE UP OF METAL | | |
-|9|What should be the size of the product| 30CM HEIGHT, 20CM WIDTH | | | YES |
-|10|Should the machine be user friendly| SHOULD BE USER FRIENDLY | YES | | | 
-|11|Load detection should be in the machine | LOAD DETECTION | | YES | |
-|12|At what time product should be deliverd| TWO MOUNTHS | | | YES |
-|13|How much objects should be lifted at a time | ONE AT A TIME | | YES | |
+|5|Duration of machine | Two hours | | | YES |
+|6|Do you want a automated machine or manual| Semiautomatic | THE MACHINE SHOULD BE SEMIAUTOMATIC | | |
+|7|Connectivity of the product | The machine should be protable |  IT SHOULD BE PROTABLE | | |
+|8|What kind of material should be used | metal| IT SHOULD BE MADE UP OF METAL | | |
+|9|What should be the size of the product| 30CM Height, 20CM Width | | | YES |
+|10|Should the machine be user friendly| Should be user friendly | YES | | | 
+|11|Load detection should be in the machine | Load detection | | YES | |
+|12|At what time product should be deliverd| Two months | | | YES |
+|13|How much objects should be lifted at a time | One at a time| | YES | |
 |14| Which servos have to be used |PWM | THE SERVOS HAVE TO USED | | | 
-|15|What kind of electric wire should be used for the arm | JUMPERD WIRE | THE ELECTRIC SHOULD BE USED | | |
-|16|Connectivity of the product | BLUETOOTH | | YES | |
-|17|What should be the range of bluetooth | 18 METERS | RANGE OF BLUETOTH | | |
-|18|Is there battery rechargable for a machine| BATTERY RECHARGEABLE | YES | | |
+|15|What kind of electric wire should be used for the arm | Jumpered wire | THE ELECTRIC SHOULD BE USED | | |
+|16|Connectivity of the product | Bluetooth | | YES | |
+|17|What should be the range of bluetooth | 18 Meters | RANGE OF BLUETOTH | | |
+|18|Is there battery rechargable for a machine| Battery rechargeable | YES | | |
 
 
 PROBLEM DEFINITION  VERSION 1.1   
@@ -38,11 +38,11 @@ TABLE 2: OBSERVATION FROM A LITERATURE SURVEY
 
 | SI NO | OBSERVATION FROM SURVEY | REQUIREMENTS |
 |-------| -----------             | -------------|
-|1.| WEIGHT OF MACHINE | IT SHOULD BE EASY TO CARRY AND TRANSPORTABLE |
-|2.| NUMBER OF OPERATION | THE MACHINE SHOULD WORK FINE FOR AT LEAST 8 TO 10 ATTEMPTS |
-|3.| COST | MACHINE SHOULD BE BUILD WITH MINIMUM BUDGET |
-|4.| NO OF MATERIAL SHOULD BE LIFT | THE  MACHINE SHOULD LIFT 2 OBJECT PER MIN |
-|5.| MATERIAL TO BE USED | MATERIALS USED TO BUILD MUST BE NON TOXIC AND LIGHT WEIGHT |
+|1.| Weight of machine | It should be easy to carry and transportable|
+|2.| Number of operation | The machine should work fine for at least 8 to 10 attempts |
+|3.| Cost | Machine should be build with minimum budget |
+|4.| No of material should be lift | The machine should lift 2 object per min |
+|5.| Material to be used| Materials used to build must be non toxic and light weight |
 
 PROBLEM DEFINITION VERSION 1.2
 
