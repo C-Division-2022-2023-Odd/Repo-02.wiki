@@ -87,6 +87,7 @@ Design a machine which is light weighted and having 1.5ft*1.5ft*1.5ft dimensions
 
 
 PROBLEM DEFINITION VERSION 1.3
+
 Design a semi automated robotic arm, which is able to do accurate and hygienic ,pick and place, it should be portable and user friendly. it should exceed the volume of 2 cubic feet , it should work for 1 hour continuously, aluminium or steel material should be used, budget should not exceed RS 5000.
 
 
