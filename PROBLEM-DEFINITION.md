@@ -38,9 +38,6 @@ TABLE 2: OBSERVATION FROM A LITERATURE SURVEY
 |4.| No of material should be lift | The machine should lift 2 object per min |
 |5.| Material to be used| Materials used to build must be non toxic and light weight |
 
-PROBLEM DEFINITION VERSION 1.2
-
-Design a semi-automatic robo arm, which is able to do accurate and hygienic ,pick and place, it should be portable and user friendly. ,and it should be able to  pick one object  at one  time, the arm should run minimum ( per minute, budget to build should not exceed Rs. 4000andit should work for 3 hours continuously.
 
 IDENTIFYING CLIENT'S OBJECTIVES
 |  |                                                  |
@@ -53,11 +50,21 @@ IDENTIFYING CLIENT'S OBJECTIVES
 
 
 PROBLEM DEFINITION  VERSION 1.1   
+Design a semi-automatic robotic arm, which is able to do accurate and hygienic ,pick and place, it should be portable and user friendly. ,and it should be able to  pick one object  at one  time, the arm should run minimum ( per minute, budget to build should not exceed Rs. 5000andit should work for 3 hours continuously.
 
-Design a semi-automatic robotic arm ,which is able to do accurate and hygienic, pick and place , it should be portable and user - friendly ,and it should be able to pick one object at one time ,
 
 1.4 IDENTIFY CONSTRAINTS 
+|SI NO| CONSTRAINTS|
+|-----|------------|
+|1|Machine should be less weighted|
+|2| Dimensions 1.5ft*1.5ft*1.5ft|
+|3|Machine should fix at least one item per minute |
+|4| Machine should work for one hour|
+|5| Cost of the machine should be within RS 5000|
 
+PROBLEM DEFINITION VERSION 1.2
+
+Design a machine which is light weighted and having 1.5ft*1.5ft*1.5ft dimensions. it should fix at least one item per minute, it should work for one hour and the cost of the should be within RS 5000
 
 
 
