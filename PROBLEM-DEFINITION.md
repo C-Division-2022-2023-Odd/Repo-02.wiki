@@ -5,26 +5,26 @@ Material handling can improve customer service by making products easy to find ,
 
 TABLE 1: QUESTIONS AND ANSWERS 
 
-|SI||QUESTION | ANSWERS    | OBJECTIVE |FUNCTION | CONSTRAINT |
-|---------|------------|-----------|---------|------------|  
+|SI |QUESTION | ANSWERS    | OBJECTIVE |FUNCTION | CONSTRAINT |
+|--|-------|------------|-----------|---------|------------|  
 |1| How much machine can cost | 50000 |    |   | YES   |
 |2| What kind of features expected | SENSOR , BLUETOTH |  | YES | |
-|3| LESS THEN ONE KG | | | YES |
-|4| 1.5FT*1.5FT*1.5FT| | |YES|
-|5| TWO HOURS | | | YES |
-|6| SEMIAUTOMATIC | THE MACHINE SHOULD BE SEMIAUTOMATIC | | |
-|7| THE MACHINE SHOULD BE PROTABLE |  IT SHOULD BE PROTABLE | | |
-|8| METAL | IT SHOULD BE MADE UP OF METAL | | |
-|9| 30CM HEIGHT, 20CM WIDTH | | | YES |
-|10| SHOULD BE USER FRIENDLY | YES | | | 
-|11| LOAD DETECTION | | YES | |
-|12| TWO MOUNTHS | | | YES |
-|13| ONE AT A TIME | | YES | |
-|14| PWM | THE SERVOS HAVE TO USED | | | 
-|15| JUMPERD WIRE | THE ELECTRIC SHOULD BE USED | | |
-|16| BLUETOOTH | | YES | |
-|17| 18 METERS | RANGE OF BLUETOTH | | |
-|18| BATTERY RECHARGEABLE | YES | | |
+|3|Maximum weight of machine | LESS THEN ONE KG | | | YES |
+|4|What should be the size of machine|  1.5FT*1.5FT*1.5FT| | |YES|
+|5|Duration of machine | TWO HOURS | | | YES |
+|6|Do you want a automated machine or manual| SEMIAUTOMATIC | THE MACHINE SHOULD BE SEMIAUTOMATIC | | |
+|7|Connectivity of the product | THE MACHINE SHOULD BE PROTABLE |  IT SHOULD BE PROTABLE | | |
+|8|What kind of material should be used | METAL | IT SHOULD BE MADE UP OF METAL | | |
+|9|What should be the size of the product| 30CM HEIGHT, 20CM WIDTH | | | YES |
+|10|Should the machine be user friendly| SHOULD BE USER FRIENDLY | YES | | | 
+|11|Load detection should be in the machine | LOAD DETECTION | | YES | |
+|12|At what time product should be deliverd| TWO MOUNTHS | | | YES |
+|13|How much objects should be lifted at a time | ONE AT A TIME | | YES | |
+|14| Which servos have to be used |PWM | THE SERVOS HAVE TO USED | | | 
+|15|What kind of electric wire should be used for the arm | JUMPERD WIRE | THE ELECTRIC SHOULD BE USED | | |
+|16|Connectivity of the product | BLUETOOTH | | YES | |
+|17|What should be the range of bluetooth | 18 METERS | RANGE OF BLUETOTH | | |
+|18|Is there battery rechargable for a machine| BATTERY RECHARGEABLE | YES | | |
 
 
 PROBLEM DEFINITION  VERSION 1.1   
