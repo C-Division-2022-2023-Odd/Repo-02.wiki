@@ -5,10 +5,10 @@ Material handling can improve customer service by making products easy to find ,
 
 TABLE 1: QUESTIONS AND ANSWERS 
 
-|QUESTION | ANSWERS    | OBJECTIVE |FUNCTION | CONSTRAINT |
+|SI||QUESTION | ANSWERS    | OBJECTIVE |FUNCTION | CONSTRAINT |
 |---------|------------|-----------|---------|------------|  
-| 1 | 50000 |    |   | YES   |
-| 2 | SENSOR , BLUETOTH |  | YES | |
+|1| How much machine can cost | 50000 |    |   | YES   |
+|2| What kind of features expected | SENSOR , BLUETOTH |  | YES | |
 |3| LESS THEN ONE KG | | | YES |
 |4| 1.5FT*1.5FT*1.5FT| | |YES|
 |5| TWO HOURS | | | YES |
