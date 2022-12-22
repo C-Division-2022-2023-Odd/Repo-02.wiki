@@ -26,13 +26,7 @@ TABLE 1: QUESTIONS AND ANSWERS
 |17|What should be the range of bluetooth | 18 Meters | RANGE OF BLUETOTH | | |
 |18|Is there battery rechargable for a machine| Battery rechargeable | YES | | |
 
-
-PROBLEM DEFINITION  VERSION 1.1   
-
-Design a semi-automatic pick and place material handling machine , it should be portable and user - friendly , PWM servos and jumperd wires should be used for the arm , the range of bluetooth connection  should be in approximately 18 meters , the machine should be rechargable.
-
-
-3.2 BASIC SURVEY AND REQUIREMENTS
+1.2 BASIC SURVEY AND REQUIREMENTS
 
 TABLE 2: OBSERVATION FROM A LITERATURE SURVEY
 
@@ -57,17 +51,15 @@ IDENTIFYING CLIENT'S OBJECTIVES
 |4| Which servos have to be used|
 |5| Machine should be portable |
 
-CONCEPT DESIGN NO 1
-![IMG20221222143748](https://user-images.githubusercontent.com/119568313/209100032-8d92b79a-b7dc-4bdd-9081-8fae9eacc40b.jpg)
 
-CONCEPT DESIGN NO 2
-![IMG20221222143757 (2)](https://user-images.githubusercontent.com/119568313/209100923-9fab7d24-5720-4798-b8ed-ac2483f8291e.jpg)
+PROBLEM DEFINITION  VERSION 1.1   
 
-CONCEPT DESIGN NO 3 
-![IMG20221222143807 (2)](https://user-images.githubusercontent.com/119568313/209101154-3fc442c1-aa9a-4941-82df-7f392f633223.jpg)
+Design a semi-automatic robotic arm ,which is able to do accurate and hygienic, pick and place , it should be portable and user - friendly ,and it should be able to pick one object at one time ,
 
-CONCEPT DESIGN NO 4
-![IMG20221222143820 (2)](https://user-images.githubusercontent.com/119568313/209101304-f0f0a8a7-c7de-4653-8248-c0255a5e74c1.jpg)
+1.4 IDENTIFY CONSTRAINTS 
+
+
+
 
 
 
