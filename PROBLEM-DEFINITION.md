@@ -48,7 +48,7 @@ PROBLEM DEFINITION VERSION 1.2
 
 Design a semi-automatic robo arm, which is able to do accurate and hygienic ,pick and place, it should be portable and user friendly. ,and it should be able to  pick one object  at one  time, the arm should run minimum ( per minute, budget to build should not exceed Rs. 4000andit should work for 3 hours continuously.
 
-IDENTIFYING CLIENT'S OBJECTS
+IDENTIFYING CLIENT'S OBJECTIVES
 |  |                                                  |
 |--|--------------------------------------------------|
 |1 | MACHINE SHOULD BE SEMIAUTOMATED OR MANUAL MACHINE |
