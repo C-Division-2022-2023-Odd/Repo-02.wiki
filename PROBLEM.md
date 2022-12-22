@@ -27,7 +27,7 @@ TABLE 1: QUESTIONS AND ANSWERS
 |18| BATTERY RECHARGEABLE | YES | | |
 
 
-PROBLEM DEFINITION 
+PROBLEM DEFINITION  VERSION 1.1   
 
 Design a semi-automatic pick and place material handling machine , it should be portable and user - friendly , PWM servos and jumperd wires should be used for the arm , the range of bluetooth connection  should be in approximately 18 meters , the machine should be rechargable.
 
@@ -43,6 +43,9 @@ TABLE 2: OBSERVATION FROM A LITERATURE SURVEY
 |3.| COST | MACHINE SHOULD BE BUILD WITH MINIMUM BUDGET |
 |4.| NO OF MATERIAL SHOULD BE LIFT | THE  MACHINE SHOULD LIFT 2 OBJECT PER MIN |
 |5.| MATERIAL TO BE USED | MATERIALS USED TO BUILD MUST BE NON TOXIC AND LIGHT WEIGHT |
+PROBLEM DEFINITION VERSION 1.2
+
+Design a semi-automatic robo arm, which is able to do accurate and hygienic ,pick and place, it should be portable and user friendly. ,and it should be able to  pick one object  at one  time, the arm should run minimum ( per minute, budget to build should not exceed Rs. 4000andit should work for 3 hours continuously.
 
 IDENTIFYING CLIENT'S OBJECTS
 |  |                                                  |
