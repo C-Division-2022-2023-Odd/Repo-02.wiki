@@ -26,6 +26,12 @@ TABLE 1: QUESTIONS AND ANSWERS
 |17| 18 METERS | RANGE OF BLUETOTH | | |
 |18| BATTERY RECHARGEABLE | YES | | |
 
+
+PROBLEM DEFINITION 
+
+Design a semi-automatic pick and place material handling machine , it should be portable and user - friendly , PWM servos and jumperd wires should be used for the arm , the range of bluetooth connection  should be in approximately 18 meters , the machine should be rechargable.
+
+
 3.2 BASIC SURVEY AND REQUIREMENTS
 
 TABLE 2: OBSERVATION FROM A LITERATURE SURVEY
@@ -37,3 +43,15 @@ TABLE 2: OBSERVATION FROM A LITERATURE SURVEY
 |3.| COST | MACHINE SHOULD BE BUILD WITH MINIMUM BUDGET |
 |4.| NO OF MATERIAL SHOULD BE LIFT | THE  MACHINE SHOULD LIFT 2 OBJECT PER MIN |
 |5.| MATERIAL TO BE USED | MATERIALS USED TO BUILD MUST BE NON TOXIC AND LIGHT WEIGHT |
+
+IDENTIFYING CLIENT'S OBJECTS
+|  |                                                  |
+|--|--------------------------------------------------|
+|1 | MACHINE SHOULD BE SEMIAUTOMATED OR MANUAL MACHINE |
+|2 | WHAT KIND OF MATERIAL SHOULD BE USED |
+|3| MACHINE SHOULD BE USER FRIENDLY|
+|4| WHICH SERVOS HAVE TO BE USED |
+|5| MACHINE SHOULD BE PORTABLE |
+
+
+
