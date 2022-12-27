@@ -15,16 +15,14 @@ TABLE 1: QUESTIONS AND ANSWERS
 |6|Do you want a automated machine or manual| Semiautomatic | The machine should be semiautomatic | | |
 |7|Connectivity of the product | connective of the product |  It should be protable | | |
 |8|What kind of material should be used | metal| It should be made up of metal | | |
-|9|What should be the size of the product| 30CM Height, 20CM Width | | | YES |
-|10|Should the machine be user friendly| Should be user friendly | YES | | | 
-|11|Load detection should be in the machine | Load detection | | YES | |
-|12|At what time product should be deliverd| Two months | | | YES |
-|13|How many objects should be lifted at a time | One at a time| | YES | |
-|14| Which servos have to be used |PWM | The servos have to used | | | 
-|15|What kind of electric wire should be used for the arm | Jumpered wire | The electric should be used | | |
-|16|Connectivity of the product | Bluetooth | | Yes | |
-|17|What should be the range of bluetooth | 18 Meters | RANGE OF BLUETOTH | | |
-|18|Is there battery rechargable for a machine|  | | | YES|
+|9|Should the machine be user friendly| Should be user friendly | YES | | | 
+|10|Load detection should be in the machine | Load detection | | YES | |
+|11|At what time product should be deliverd| Two months | | | YES |
+|12|How many objects should be lifted at a time | One at a time| | YES | |
+|13|What kind of electric wire should be used for the arm | Jumpered wire | The electric should be used | | |
+|14|Connectivity of the product | Bluetooth | | Yes | |
+|15|What should be the range of bluetooth | 18 Meters |  | |YES |
+|16|what should be the size of the object lifted| | | YES|
 
 
 
