@@ -16,3 +16,15 @@ Function tree:
 Functional clustering:
 
 ![morp](https://user-images.githubusercontent.com/119568313/209606989-8ef8a467-5d78-4efb-9518-b5ed7515d7aa.png)
+
+Subsystems identified
+
+1.picking up the object
+2. transfering yhe object
+3. placing the object
+4. casing
+
+Establing means - morphological chart
+
+
+
