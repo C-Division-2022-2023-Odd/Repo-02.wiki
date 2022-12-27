@@ -7,11 +7,11 @@ TABLE 1: QUESTIONS AND ANSWERS
 
 |SI |QUESTION | ANSWERS    | OBJECTIVE |FUNCTION | CONSTRAINT |
 |--|-------|------------|-----------|---------|------------|  
-|1| How much machine can cost | 50000 |    |   | YES   |
+|1| How much machine can cost | 5000 |    |   | YES   |
 |2| What kind of features expected | sensor,bluetooth |  | YES | |
-|3|Maximum weight of machine | Less then one kg | | | YES |
-|4|What should be the size of machine|  1.5FT*1.5FT*1.5FT| | |YES|
-|5|Duration of machine | Two hours | | | YES |
+|3|Maximum weight of machine |2 or 3 kg | | | YES |
+|4|What should be the size of machine|  2 ft*2ft*2ft| | |YES|
+|5|Duration of machine | 3 hours | | | YES |
 |6|Do you want a automated machine or manual| Semiautomatic | The machine should be semiautomatic | | |
 |7|Connectivity of the product | The machine should be protable |  It should be protable | | |
 |8|What kind of material should be used | metal| It should be made up of metal | | |
