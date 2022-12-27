@@ -1,12 +1,17 @@
    Establishing Functions:
 |sl.no|Functions|
 |------ |-------|
-|1 |Sense the object|
-|2|Hold the object|
-|3|Lift the object|
-|4|Move the object|
-|5|Detect any disturbance|
-|6|Place the object|
+|1 |Move the bot near the object|
+|2|Detect any obstacles|
+|3|Divert the path towards the object|
+|4|Sense the object|
+|5|Hold the object|
+|6|Lift the object|
+|7|Transfer the object|
+|8|Move the fork downwards|
+|9|Drop the object|
+
+
 
 Function tree:
 
