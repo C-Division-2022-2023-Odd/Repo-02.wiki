@@ -45,8 +45,9 @@ IDENTIFYING CLIENT'S OBJECTIVES
 |3| Machine should be user friendly|
 |4| Machine should be portable |
 
-PROBLEM DEFINITION  VERSION 1.1   
 
+PROBLEM DEFINITION  VERSION 1.1   
+Design a semi-automatic robotic arm, which is able to do accurate and hygienic ,pick and place, it should be portable and user friendly. ,and it should be able to  pick one object per 30 sec, budget to build should not exceed Rs. 5000 and it should work for 3 hours continuously.
 
 
 1.4 IDENTIFY CONSTRAINTS 
