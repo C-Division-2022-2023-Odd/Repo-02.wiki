@@ -26,5 +26,6 @@ Subsystems identified
 
 Establing means - morphological chart
 
+![image](https://user-images.githubusercontent.com/119568313/209610551-54f1c50f-0e78-4b6c-a7b8-9592c033536e.png)
 
 
