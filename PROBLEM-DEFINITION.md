@@ -7,22 +7,22 @@ TABLE 1: QUESTIONS AND ANSWERS
 
 |SI |QUESTION | ANSWERS    | OBJECTIVE |FUNCTION | CONSTRAINT |
 |--|-------|------------|-----------|---------|------------|  
-|1| How much machine can cost | 5000 |    |   | YES   |
-|2| What kind of features expected | sensor,bluetooth |  | YES | |
-|3|Maximum weight of machine |2 or 3 kg | | | YES |
-|4|What should be the size of machine|  2 ft*2ft*2ft| | |YES|
+|1| How much machine can cost | 5000 |    |   | yes   |
+|2| What kind of features expected | sensor,bluetooth |  | yes | |
+|3|Maximum weight of machine |2 or 3 kg | | | yes |
+|4|What should be the size of machine|  2 ft*2ft*2ft| | |yes|
 |5|Duration of machine | 3 hours | | | YES |
 |6|Do you want a automated machine or manual| Semiautomatic | yes| | |
 |7|Connectivity of the product | connective of the product |  yes | | |
 |8|What kind of material should be used | acrylic sheet or foam board| yes | | |
-|9|Should the machine be user friendly| Should be user friendly | YES | | | 
-|10|Load detection should be in the machine | Load detection | | YES | |
-|11|At what time product should be deliverd| Two months | | | YES |
-|12|How many objects should be lifted at a time | One at a time| | YES | |
+|9|Should the machine be user friendly| Should be user friendly | yes | | | 
+|10|Load detection should be in the machine | Load detection | | yes | |
+|11|At what time product should be deliverd| Two months | | | yes |
+|12|How many objects should be lifted at a time | One at a time| | yes | |
 |13|What kind of electric wire should be used for the arm | Jumpered wire | yes | | |
 |14|Connectivity of the product | Bluetooth | | Yes | |
-|15|What should be the range of bluetooth | 18 Meters |  | |YES |
-|16|what should be the size of the object lifted|200 to 500gm   | | | YES|
+|15|What should be the range of bluetooth | 18 Meters |  | |yes|
+|16|what should be the size of the object lifted|200 to 500gm   | | | yes|
 
 
 
