@@ -14,7 +14,7 @@ TABLE 1: QUESTIONS AND ANSWERS
 |5|Duration of machine | 3 hours | | | YES |
 |6|Do you want a automated machine or manual| Semiautomatic | The machine should be semiautomatic | | |
 |7|Connectivity of the product | connective of the product |  It should be protable | | |
-|8|What kind of material should be used | metal| It should be made up of metal | | |
+|8|What kind of material should be used | arcylic sheet or foam board| It should be made up of metal | | |
 |9|Should the machine be user friendly| Should be user friendly | YES | | | 
 |10|Load detection should be in the machine | Load detection | | YES | |
 |11|At what time product should be deliverd| Two months | | | YES |
