@@ -10,3 +10,8 @@
 
 Function tree
 
+![morp](https://user-images.githubusercontent.com/119568313/209606989-8ef8a467-5d78-4efb-9518-b5ed7515d7aa.png)
+
+Functional clustering
+
+![morp](https://user-images.githubusercontent.com/119568313/209606989-8ef8a467-5d78-4efb-9518-b5ed7515d7aa.png)
