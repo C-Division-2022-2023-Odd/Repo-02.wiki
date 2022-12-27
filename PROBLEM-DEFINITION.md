@@ -14,7 +14,7 @@ TABLE 1: QUESTIONS AND ANSWERS
 |5|Duration of machine | 3 hours | | | YES |
 |6|Do you want a automated machine or manual| Semiautomatic | The machine should be semiautomatic | | |
 |7|Connectivity of the product | connective of the product |  It should be protable | | |
-|8|What kind of material should be used | arcylic sheet or foam board| It should be made up of metal | | |
+|8|What kind of material should be used | acrylic sheet or foam board| It should be made up of metal | | |
 |9|Should the machine be user friendly| Should be user friendly | YES | | | 
 |10|Load detection should be in the machine | Load detection | | YES | |
 |11|At what time product should be deliverd| Two months | | | YES |
@@ -44,8 +44,8 @@ TABLE 2: OBSERVATION FROM A LITERATURE SURVEY
 IDENTIFYING CLIENT'S OBJECTIVES
 |  |                                                  |
 |--|--------------------------------------------------|
-|1 | Machine should be semiautomatic or manual machine |
-|2 | What kind of material should be used|
+|1 | Machine should be semi automatic||
+|2|machine should be made up of acrylic sheet or foam board|
 |3| Machine should be user friendly|
 |4| Which servos have to be used|
 |5| Machine should be portable |
