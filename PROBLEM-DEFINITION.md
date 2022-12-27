@@ -22,7 +22,7 @@ TABLE 1: QUESTIONS AND ANSWERS
 |13|What kind of electric wire should be used for the arm | Jumpered wire | The electric should be used | | |
 |14|Connectivity of the product | Bluetooth | | Yes | |
 |15|What should be the range of bluetooth | 18 Meters |  | |YES |
-|16|what should be the size of the object lifted| | | YES|
+|16|what should be the size of the object lifted|200gms to 500gms | | YES|
 
 
 
