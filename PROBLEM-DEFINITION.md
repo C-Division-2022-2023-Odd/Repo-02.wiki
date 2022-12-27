@@ -24,7 +24,7 @@ TABLE 1: QUESTIONS AND ANSWERS
 |15|What kind of electric wire should be used for the arm | Jumpered wire | The electric should be used | | |
 |16|Connectivity of the product | Bluetooth | | Yes | |
 |17|What should be the range of bluetooth | 18 Meters | RANGE OF BLUETOTH | | |
-|18|Is there battery rechargable for a machine|  | YES | | |
+|18|Is there battery rechargable for a machine|  | | | YES|
 
 
 
