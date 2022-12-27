@@ -13,18 +13,18 @@ TABLE 1: QUESTIONS AND ANSWERS
 |4|What should be the size of machine|  2 ft*2ft*2ft| | |YES|
 |5|Duration of machine | 3 hours | | | YES |
 |6|Do you want a automated machine or manual| Semiautomatic | The machine should be semiautomatic | | |
-|7|Connectivity of the product | The machine should be protable |  It should be protable | | |
+|7|Connectivity of the product | connective of the product |  It should be protable | | |
 |8|What kind of material should be used | metal| It should be made up of metal | | |
 |9|What should be the size of the product| 30CM Height, 20CM Width | | | YES |
 |10|Should the machine be user friendly| Should be user friendly | YES | | | 
 |11|Load detection should be in the machine | Load detection | | YES | |
 |12|At what time product should be deliverd| Two months | | | YES |
-|13|How much objects should be lifted at a time | One at a time| | YES | |
+|13|How many objects should be lifted at a time | One at a time| | YES | |
 |14| Which servos have to be used |PWM | The servos have to used | | | 
 |15|What kind of electric wire should be used for the arm | Jumpered wire | The electric should be used | | |
 |16|Connectivity of the product | Bluetooth | | Yes | |
 |17|What should be the range of bluetooth | 18 Meters | RANGE OF BLUETOTH | | |
-|18|Is there battery rechargable for a machine| Battery rechargeable | YES | | |
+|18|Is there battery rechargable for a machine|  | YES | | |
 
 
 
