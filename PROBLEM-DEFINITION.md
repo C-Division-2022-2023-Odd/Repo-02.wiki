@@ -35,11 +35,7 @@ TABLE 2: OBSERVATION FROM A LITERATURE SURVEY
 |1.| Weight of machine | It should be easy to carry and transportable|
 |2.| Number of operation | The machine should work fine for at least 8 to 10 attempts |
 |3.| Cost | Machine should be build with minimum budget |
-|4.| No of material should be lift | The machine should lift 2 object per min |
-|5.| Material to be used| Materials used to build must be non toxic and light weight |
-
-
-
+|4.| No of material should be lift | The machine should lift 1 object per 30 sec |
 
 IDENTIFYING CLIENT'S OBJECTIVES
 |  |                                                  |
@@ -47,13 +43,9 @@ IDENTIFYING CLIENT'S OBJECTIVES
 |1 | Machine should be semi automatic||
 |2|machine should be made up of acrylic sheet or foam board|
 |3| Machine should be user friendly|
-|4| Which servos have to be used|
-|5| Machine should be portable |
-
-
+|4| Machine should be portable |
 
 PROBLEM DEFINITION  VERSION 1.1   
-Design a semi-automatic robotic arm, which is able to do accurate and hygienic ,pick and place, it should be portable and user friendly. ,and it should be able to  pick one object  at one  time, the arm should run minimum ( per minute, budget to build should not exceed Rs. 5000andit should work for 3 hours continuously.
 
 
 
