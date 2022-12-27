@@ -11,7 +11,7 @@ TABLE 1: QUESTIONS AND ANSWERS
 |2| What kind of features expected | sensor,bluetooth |  | yes | |
 |3|Maximum weight of machine |2 or 3 kg | | | yes |
 |4|What should be the size of machine|  2 ft*2ft*2ft| | |yes|
-|5|Duration of machine | 3 hours | | | YES |
+|5|Duration of machine | 3 hours | | | yes|
 |6|Do you want a automated machine or manual| Semiautomatic | yes| | |
 |7|Connectivity of the product | connective of the product |  yes | | |
 |8|What kind of material should be used | acrylic sheet or foam board| yes | | |
