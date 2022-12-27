@@ -77,10 +77,11 @@ Design a machine which is light weighted and having 1.5ft*1.5ft*1.5ft dimensions
 1.5 ESTABLISH FUNCTION 
 |SI NO| FUNCTION |
 |-----|-----------|
-|01| Expected features |
-|02| Load detection |
-|03| Lifting the object at time |
-|04| Bluetooth connectivity |
+|01| The machine should have object lifting capacity |
+|02| The machine should be able to detect load |
+|03| Machine should have sensor and bluetooth connectivity |
+|04| Machine should be hydraulic operated|
+|05| Machine should be interactive with user|
 
 
 
