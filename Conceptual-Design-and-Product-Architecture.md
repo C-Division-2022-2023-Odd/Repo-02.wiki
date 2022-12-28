@@ -15,11 +15,21 @@
 
 Function tree:
 
+![image](https://user-images.githubusercontent.com/119510284/209850888-63f9e021-f04b-4588-8c82-7ab52e034eac.png)
 
 
 
 
 Functional clustering:
+
+
+
+
+
+
+
+
+![image](https://user-images.githubusercontent.com/119510284/209850993-5bd5a4c4-d3a3-44c4-a972-f4a1c35f00c0.png)
 
 
 
