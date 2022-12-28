@@ -38,7 +38,7 @@ TABLE 2: OBSERVATION FROM A LITERATURE SURVEY
 |4.| No of material should be lift | The machine should lift 1 object per 30 sec |
 
 IDENTIFYING CLIENT'S OBJECTIVES
-|  |                                                  |
+| sl.no |     objectives                                             |
 |--|--------------------------------------------------|
 |1 | Machine should be semi automatic||
 |2|machine should be made up of acrylic sheet or foam board|
