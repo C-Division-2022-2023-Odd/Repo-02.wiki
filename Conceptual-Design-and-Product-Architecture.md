@@ -34,12 +34,23 @@ Functional clustering:
 
 
 
-Subsystems identified
 
-1.picking up the object
-2. transfering yhe object
-3. placing the object
-4. casing
+
+
+
+Subsystems identified 
+
+
+
+
+1.picking up the object 
+2.transferring the object
+3.placing the object    
+4.casing                 
+
+
+
+
 
 Establing means - morphological chart
 
