@@ -46,3 +46,73 @@ Establing means - morphological chart
 ![image](https://user-images.githubusercontent.com/119568313/209610551-54f1c50f-0e78-4b6c-a7b8-9592c033536e.png)
 
 
+
+
+
+
+
+
+
+
+Concept Generation
+
+Concept 1:
+
+
+![image](https://user-images.githubusercontent.com/119510284/209912274-ca54eac2-6855-4b8b-a9d6-387d2acbf043.png)
+
+
+
+Concept 2:
+
+
+
+
+![image](https://user-images.githubusercontent.com/119510284/209912612-0833f3af-716c-4694-ba69-79b053e238db.png)
+
+
+
+
+
+Concept 3:
+
+
+
+
+
+
+
+![image](https://user-images.githubusercontent.com/119510284/209912995-66ba6a72-ac5c-4b4d-8bcb-60e769cb4b88.png)
+
+
+
+
+
+
+Concept 4:
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
