@@ -1,5 +1,5 @@
 PuGH CHART
-|Design objectives|weights|robotic arm| conveyor belt| crane with conveyor belt| forklift|
+|Design objectives|weights|crane with conveyor| conveyor belt| robotic arm | forklift|
 |-----------------|-------|-----------|--------------|--------------------------|--------|
 |saftey ||||||
 |Ease of use||||||
