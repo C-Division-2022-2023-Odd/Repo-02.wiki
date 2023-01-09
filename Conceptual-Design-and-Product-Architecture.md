@@ -8,8 +8,7 @@
 |5|Hold the object|
 |6|Lift the object|
 |7|Transfer the object|
-|8|Move the fork downwards|
-|9|Drop the object|
+|8|Drop the object|
 
 
 
