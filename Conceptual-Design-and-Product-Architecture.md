@@ -53,8 +53,8 @@ Subsystems identified
 
 Establing means - morphological chart
 
-![image](https://user-images.githubusercontent.com/119568313/209610551-54f1c50f-0e78-4b6c-a7b8-9592c033536e.png)
 
+![ss](https://user-images.githubusercontent.com/119568313/211454708-e542810a-5d13-4387-a2ba-a9a66c942732.png)
 
 
 
@@ -67,9 +67,7 @@ Establing means - morphological chart
 Concept Generation
 
 Concept 1:
-
-
-![image](https://user-images.githubusercontent.com/119510284/209912274-ca54eac2-6855-4b8b-a9d6-387d2acbf043.png)
+![image](https://user-images.githubusercontent.com/119510284/209914328-c78c6442-f759-4855-95cd-390c2643a793.png)
 
 
 
@@ -101,12 +99,14 @@ Concept 3:
 
 Concept 4:
 
+![image](https://user-images.githubusercontent.com/119510284/209912274-ca54eac2-6855-4b8b-a9d6-387d2acbf043.png)
 
 
 
 
 
-![image](https://user-images.githubusercontent.com/119510284/209914328-c78c6442-f759-4855-95cd-390c2643a793.png)
+
+
 
 
 
