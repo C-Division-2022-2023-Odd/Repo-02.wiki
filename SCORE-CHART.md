@@ -29,3 +29,5 @@ JUSTIFICTION FOR SCORE
 ||Effectiveness|4|sometimes vaccum may fail to work|
 ||use of standard parts|-12|contains some complex parts|
 | | cost| -10|Some parts are costly|
+|4|portability|4|Easy to move because it weight less|
+||
