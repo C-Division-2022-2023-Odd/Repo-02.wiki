@@ -14,9 +14,8 @@
 
 Function tree:
 
-![image](https://user-images.githubusercontent.com/119510284/209850888-63f9e021-f04b-4588-8c82-7ab52e034eac.png)
 
-
+![IMG-20230109-WA0039](https://user-images.githubusercontent.com/119568313/211449651-88e378cf-80f3-4950-a28e-c3b039cd5426.jpg)
 
 
 Functional clustering:
@@ -26,9 +25,10 @@ Functional clustering:
 
 
 
+![IMG-20230110-WA0003](https://user-images.githubusercontent.com/119568313/211454346-54fcaf9f-ec17-4c07-b15c-2b739aff8aa8.jpg)
 
 
-![image](https://user-images.githubusercontent.com/119510284/209850993-5bd5a4c4-d3a3-44c4-a972-f4a1c35f00c0.png)
+
 
 
 
