@@ -31,3 +31,6 @@ JUSTIFICTION FOR SCORE
 | | cost| -10|Some parts are costly|
 |4|portability|4|Easy to move because it weight less|
 ||Ease of use|8|controller has basic movements|
+||Effectiveness|12|it has a lot of mobility|
+||Use of standard parts |18|parts are very easy to obtain|
+||cost |10||
