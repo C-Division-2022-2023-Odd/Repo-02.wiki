@@ -10,7 +10,7 @@ TABLE 1: QUESTIONS AND ANSWERS
 |1| How much machine can cost | 5000 |    |   | YES   |
 |2| What kind of features expected | sensor,bluetooth |  | YES | |
 |3|Maximum weight of machine |2 or 3 kg | | | YES |
-|4|What should be the size of machine|  2 ft*2ft*2ft| | |YES|
+|4|What should be the size of machine|  1ft*1.5ft*0.7ft| | |YES|
 |5|Duration of machine | 3 hours | | | YES |
 |6|Do you want a automated machine or manual| Semiautomatic | The machine should be semiautomatic | | |
 |7|Connectivity of the product | connective of the product |  It should be protable | | |
@@ -63,7 +63,7 @@ Design a semi-automatic robotic arm, which is able to do accurate and hygienic ,
 
 PROBLEM DEFINITION VERSION 1.2
 
-Design a machine which is light weighted and having 1.5ft*1.5ft*1.5ft dimensions. it should fix at least one item per minute, it should work for one hour and the cost of the should be within RS 5000.
+Design a machine which is light weighted and having 1ft*1.5ft*0.7ft dimensions. it should fix at least one item per minute, it should work for one hour and the cost of the should be within RS 5000.
 
 
 
