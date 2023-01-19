@@ -54,7 +54,7 @@ Design a semi-automatic robotic arm, which is able to do accurate and hygienic ,
 |SI NO| CONSTRAINTS|
 |-----|------------|
 |1|Machine should be less weighted|
-|2| Dimensions 2ft*2ft*2ft|
+|2| Dimensions 1ft*1.5ft*0.7ft|
 |3|Machine should fix at least one item per minute |
 |4| Machine should work for two or three hour|
 |5| Cost of the machine should be within RS 5000|
