@@ -9,8 +9,8 @@ TABLE 1: QUESTIONS AND ANSWERS
 |--|-------|------------|-----------|---------|------------|  
 |1| How much machine can cost | 5000 |    |   | YES   |
 |2| What kind of features expected | sensor,bluetooth |  | YES | |
-|3|Maximum weight of machine |2 or 3 kg | | | YES |
-|4|What should be the size of machine|  1ft*1.5ft*0.7ft| | |YES|
+|3|Maximum weight of machine |2 kg | | | YES |
+|4|What should be the size of machine|  0.7ft*1ft*0.7ft| | |YES|
 |5|Duration of machine | 3 hours | | | YES |
 |6|Do you want a automated machine or manual| Semiautomatic | The machine should be semiautomatic | | |
 |7|Connectivity of the product | connective of the product |  It should be protable | | |
@@ -19,7 +19,7 @@ TABLE 1: QUESTIONS AND ANSWERS
 |10|Load detection should be in the machine | Load detection | | YES | |
 |11|At what time product should be deliverd| Two months | | | YES |
 |12|How many objects should be lifted at a time | One at a time| | YES | |
-|13|What kind of electric wire should be used for the arm | Jumpered wire | The electric should be used | | |
+|13| kind of electric wire should be used  | Jumpered wire | The electric should be used | | |
 |14|Connectivity of the product | Bluetooth | | Yes | |
 |15|What should be the range of bluetooth | 18 Meters |  | |YES |
 |16|what should be the size of the object lifted|200gms to 500gms | | YES|
@@ -54,7 +54,7 @@ Design a semi-automatic robotic arm, which is able to do accurate and hygienic ,
 |SI NO| CONSTRAINTS|
 |-----|------------|
 |1|Machine should be less weighted|
-|2| Dimensions 1ft*1.5ft*0.7ft|
+|2| Dimensions 0.7*1ft*0.7ft|
 |3|Machine should fix at least one item per minute |
 |4| Machine should work for two or three hour|
 |5| Cost of the machine should be within RS 5000|
