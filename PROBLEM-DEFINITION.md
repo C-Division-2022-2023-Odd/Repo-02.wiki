@@ -63,7 +63,8 @@ Design a semi-automatic robotic arm, which is able to do accurate and hygienic ,
 
 PROBLEM DEFINITION VERSION 1.2
 
-Design a machine which is light weighted and having 1ft*1.5ft*0.7ft dimensions. it should fix at least one item per minute, it should work for one hour and the cost of the should be within RS 5000.
+Design a machine which is light weighted and having 0
+0.7ft*1ft*0.7ft dimensions. it should fix at least one item per minute, it should work for one hour and the cost of the should be within RS 5000.
 
 
 
