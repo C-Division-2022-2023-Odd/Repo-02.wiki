@@ -16,10 +16,8 @@ Billing of Material
 |1| Fork| Acrylic sheet|10cm long width 1cm, 10* 1cm *0.2cm,6cm*1cm*0.2cm|1|cutting and bending|
 |2|DC motor|---|---|5||
 |3|Mast|Acrylic sheet| 20cm*1cm width|---|---|
-|4|Servo motor |---|5gm/cm,360deg|1|---|
-|5| Arduino mega| ---|AT2560|1|---|
-|6|Ultrasonic sensor (HCSR04)|---|---|1|---|
-|7| Wheel|---|5*5|---|---|
-|8|Bluetooth module|---|---|2|---|
-|9|IR sensor|---|---|1|---|
-|10|motor driver|---|---|2|---|
+|4| Arduino mega| ---|AT2560|1|---|
+|5|Ultrasonic sensor (HCSR04)|---|---|1|---|
+|6| Wheel|---|5*5|---|---|
+|7|Bluetooth module|---|---|1|---|
+|8|motor driver|---|---|2|---|
