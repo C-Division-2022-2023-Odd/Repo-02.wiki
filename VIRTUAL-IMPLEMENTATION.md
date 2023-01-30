@@ -3,7 +3,9 @@ virtual implementation
 |       |subsystem 1|subsystem 2|subsystem 3|system |
 |-------|----|----|----|----|
 |3d modeling(mechanical componenets)|||||
-|flowchart||||
+|flowchart|
+![image](https://user-images.githubusercontent.com/119558571/215515885-36e9c6ac-0ad6-4c41-91bc-7ee6c19e0b14.png)
+|||
 |circuit diagram|![subsystem 1](https://user-images.githubusercontent.com/119568313/215428666-014e99e9-e0de-4ca7-b5aa-4f25c4df9e30.png)|![subsystem 2](https://user-images.githubusercontent.com/119568313/215428878-81d26e53-721b-4e71-b139-ffb4e06db5ed.png)|![subsystem 1](https://user-images.githubusercontent.com/119568313/215428666-014e99e9-e0de-4ca7-b5aa-4f25c4df9e30.png)|![image](https://user-images.githubusercontent.com/119568313/215429491-ac0d3cfa-3101-44d7-a445-65b1dca791ee.png)|
 
 Billing of material
