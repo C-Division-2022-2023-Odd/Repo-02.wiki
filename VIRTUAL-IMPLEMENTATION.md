@@ -4,8 +4,7 @@ virtual implementation
 |-------|----|----|----|----|
 |3d modeling(mechanical componenets)|||||
 |flowchart|||||
-|circuit diagram|||||
-
+|circuit diagram|![subsystem 1](https://user-images.githubusercontent.com/119568313/215428666-014e99e9-e0de-4ca7-b5aa-4f25c4df9e30.png)|![subsystem 2](https://user-images.githubusercontent.com/119568313/215428878-81d26e53-721b-4e71-b139-ffb4e06db5ed.png)|![subsystem 1](https://user-images.githubusercontent.com/119568313/215428666-014e99e9-e0de-4ca7-b5aa-4f25c4df9e30.png)|![image](https://user-images.githubusercontent.com/119568313/215429491-ac0d3cfa-3101-44d7-a445-65b1dca791ee.png)|
 
 Billing of material
 
@@ -20,3 +19,4 @@ Billing of material
 |7| Wheel|---|5*5|---|---|
 |8|Bluetooth module|---|---|2|---|
 |9|IR sensor|---|---|1|---|
+|10|motor driver|---|---|2|---|
