@@ -3,7 +3,7 @@ Virtual Implementation
 |       |subsystem 1|subsystem 2|subsystem 3|Entire subsystem |
 |-------|----|----|----|----|
 |3d modeling(mechanical components)|||||
-|flowchart|![IMG-20230130-WA0075](https://user-images.githubusercontent.com/119568313/215557453-70de1f21-fe20-4e37-8e32-a44e713c4560.jpg)||![SUSYTEM FLOWCHART](https://user-images.githubusercontent.com/119568313/215557551-2b7bc3dd-1719-4dc3-83c1-824a295fa629.png)|
+|flowchart|![IMG-20230130-WA0075](https://user-images.githubusercontent.com/119568313/215557453-70de1f21-fe20-4e37-8e32-a44e713c4560.jpg)|||![SUSYTEM FLOWCHART](https://user-images.githubusercontent.com/119568313/215557551-2b7bc3dd-1719-4dc3-83c1-824a295fa629.png)|
 |circuit diagram|![image](https://user-images.githubusercontent.com/119510284/215542267-dcb5d748-dfa1-4d6c-b710-4c6107979eaa.png)|![subsystem 2](https://user-images.githubusercontent.com/119568313/215552104-ed227f44-17ea-4051-9433-2ffc781dd782.png)|![image](https://user-images.githubusercontent.com/119510284/215542267-dcb5d748-dfa1-4d6c-b710-4c6107979eaa.png)
 
 
