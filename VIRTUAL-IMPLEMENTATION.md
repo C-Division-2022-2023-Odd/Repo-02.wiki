@@ -8,7 +8,6 @@ Virtual Implementation
 
 
 
-
 Billing of Material
 
 |SI no| Part name| material with which the part is made up of| Description about part| Quantity required| Fabrication process if needed|
@@ -21,3 +20,8 @@ Billing of Material
 |6| Wheel|---|5*5|---|---|
 |7|Bluetooth module|---|---|1|---|
 |8|motor driver|---|---|2|---|
+
+
+Motor sizing:
+  
+![image](https://user-images.githubusercontent.com/119510284/215811786-5bda504d-80c6-47fe-ad18-e484a770bd1f.png)
