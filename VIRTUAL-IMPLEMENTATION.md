@@ -13,13 +13,17 @@ Billing of Material
 |SI no| Part name| material with which the part is made up of| Description about part| Quantity required| Fabrication process if needed|
 |----|------|--|---|---|---| 
 |1| Fork| Acrylic sheet|0.5ft width*1cm,0.1ft*3cm fork width|1|cutting and bending|
-|2|DC motor|---|---|5||
+|2|DC motor|---|---|5|---|
 |3|Mast|Acrylic sheet| 20cm*1cm width|---|cutting and bending|
-|4| Arduino mega| ---|AT2560|1|---|
-|5|Ultrasonic sensor (HCSR04)|---|---|1|---|
-|6| Wheel|---|5*5|---|---|
-|7|Bluetooth module|---|---|1|---|
+|4| Micro controller| Arduino mega |AT2560|1|---|
+|5|Ultrasonic sensor (HCSR04)|---|To detect objects and measure distances |1|---|
+|6| Wheel| Object to enable it to move easily over the ground|5*5|---|---|
+|7|Bluetooth module|---|Wireless communication|1|---|
 |8|motor driver|---|---|2|---|
+|9|Bread board|---|To fix the components, no soldering is necessary and for multiple connection|1|---|
+|10|Rack and pinion| Acrylic sheet| Convert rotational motion into linear motion|1|cutting|
+|11|Red and green LED|---|---|1|---|
+
 
 
 Motor sizing:
