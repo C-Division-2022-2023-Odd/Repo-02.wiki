@@ -92,7 +92,7 @@ By comparing with table of specification for 0.0115 kg-cm ,We need DC motor of s
 <html>
 <body>
 <!--StartFragment-->
-ADAPTER SELECTION
+
 Sl.no | Components | Quantity | Voltage required | current drawn
 -- | -- | -- | -- | --
 1 | Rack and pinion | 1 |  | 
