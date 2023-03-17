@@ -1,3 +1,4 @@
+MOTOR SIZING
 
 1.Rack:
 
@@ -76,8 +77,10 @@ Final Torque = 0.2581 * 1.3
 ∴ Final Torque = 0.33553 Kg-cm @ 12V
 
 ∴ By comparing with table of specification for 0.2581 Kg-cm Rated Torque 
+
+2) DC MOTOR
  
-2)Mass of the body =0.0055kg radius=15cm=0.15m Acceleration due to gravity=9.8 m/s μ=0.85
+Mass of the body =0.0055kg radius=15cm=0.15m Acceleration due to gravity=9.8 m/s μ=0.85
 
 F=mgμ F=0.00559.80.85 F=0.0458N
 
@@ -89,7 +92,7 @@ By comparing with table of specification for 0.0115 kg-cm ,We need DC motor of s
 <html>
 <body>
 <!--StartFragment-->
-
+ADAPTER SELECTION
 Sl.no | Components | Quantity | Voltage required | current drawn
 -- | -- | -- | -- | --
 1 | Rack and pinion | 1 |  | 
