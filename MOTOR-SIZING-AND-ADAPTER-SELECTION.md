@@ -93,9 +93,10 @@ By comparing with table of specification for 0.0115 kg-cm ,We need DC motor of s
 Sl.no | Components | Quantity | Voltage required | current drawn
 -- | -- | -- | -- | --
 1 | Rack and pinion | 1 |  | 
-2 | DC motor | 5 | 12v | 600mA
+2 | DC motor | 1| 12v | 60rpm
 3 | Aurdino | 1 | 5v | 40mA
 4 |Lithium ion battery|1|  |2000mah
+5 |DC motor|4 |12v|100rpm
 <!--EndFragment-->
 </body>
 </html>
