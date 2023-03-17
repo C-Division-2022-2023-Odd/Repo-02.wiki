@@ -26,6 +26,3 @@ Billing of Material
 
 
 
-Motor sizing:
-  
-![image](https://user-images.githubusercontent.com/119510284/215811786-5bda504d-80c6-47fe-ad18-e484a770bd1f.png)
