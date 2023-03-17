@@ -86,3 +86,16 @@ Torque T=FD/2n [n=0.9] T=0.04580.3/20.9 T=0.0137/1.8 Torque-T=0.0076
 Considering factor of safety FOS=1.5 Final torque=TFOS =0.00761.5 =0.0115kg-cm
 
 By comparing with table of specification for 0.0115 kg-cm ,We need DC motor of specification 100 rpm-12v center shaft DC geared motor Number of DC motor required=1
+<html>
+<body>
+<!--StartFragment-->
+
+Sl.no | Components | Quantity | Voltage required | current drawn
+-- | -- | -- | -- | --
+1 | servo motor | 5 | 5v | 1200mA
+2 | DC motor | 1 | 12v | 600mA
+3 | Aurdino | 1 | 5v | 40mA
+
+<!--EndFragment-->
+</body>
+</html>
