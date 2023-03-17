@@ -92,8 +92,8 @@ By comparing with table of specification for 0.0115 kg-cm ,We need DC motor of s
 
 Sl.no | Components | Quantity | Voltage required | current drawn
 -- | -- | -- | -- | --
-1 | servo motor | 5 | 5v | 1200mA
-2 | DC motor | 1 | 12v | 600mA
+1 | Rack and pinion | 1 |  | 
+2 | DC motor | 5 | 12v | 600mA
 3 | Aurdino | 1 | 5v | 40mA
 
 <!--EndFragment-->
