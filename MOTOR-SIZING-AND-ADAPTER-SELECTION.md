@@ -95,7 +95,7 @@ Sl.no | Components | Quantity | Voltage required | current drawn
 1 | Rack and pinion | 1 |  | 
 2 | DC motor | 5 | 12v | 600mA
 3 | Aurdino | 1 | 5v | 40mA
-
+4 |Lithium ion battery|1|  |2000mah
 <!--EndFragment-->
 </body>
 </html>
