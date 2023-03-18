@@ -100,7 +100,7 @@ Sl.no | Components | Quantity | Voltage required | current drawn
 3 | Aurdino | 1 | 5v | 40mA
 4 |Lithium ion battery|1|  |2000mah
 5 |DC motor|4 |12v|100rpm
-6 |Double channel relay|1|5v|
+6 |Double channel relay|1|5v|150-200mA
 <!--EndFragment-->
 </body>
 </html>
